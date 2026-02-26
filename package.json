@@ -1,0 +1,23 @@
+{
+"name": "diario-inteligente-pro",
+"version": "1.0.0",
+"private": true,
+"dependencies": {
+"@capacitor/android": "^5.0.0",
+"@capacitor/cli": "^5.0.0",
+"@capacitor/core": "^5.0.0",
+"firebase": "^10.0.0",
+"lucide-react": "^0.284.0",
+"react": "^18.2.0",
+"react-dom": "^18.2.0"
+},
+"scripts": {
+"start": "vite",
+"build": "vite build",
+"preview": "vite preview"
+},
+"devDependencies": {
+"@vitejs/plugin-react": "^4.0.0",
+"vite": "^4.3.0"
+}
+}
